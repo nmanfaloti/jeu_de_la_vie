@@ -1,0 +1,34 @@
+Rapport des amelioration Jeu de la Vie
+
+Nouveau Observateur
+    NumeroGeneration: Compte le nombre de generation et affiche le nombre de cellule vivantes
+    JeuDeLaVieUI: Affiche le jeu dans une fenetre swing
+
+Nouveau Commandes
+    CommandeCouleur: Applique une couleur à une cellule (Décorateur)
+
+Nouveau Visiteurs
+    VisiteurHighLife: Variante où les cellules naissent aussi avec 6 voisins
+    VisiteurDayAndNight: Variante asymétrique avec règles spéciales
+    VisiteurSeed: nait seulement avec 2 voisins et meurt a chaque fois
+    VisiteurPaint: les cellules gardent leur état jusqu'à modification manuelle
+
+Nouveau Décorateurs 
+    CelluleCouleur: Permet à chaque cellule d'avoir sa propre couleur
+
+Nouveau Toolbar
+    Bouton Pause/Reprendre: Met en pause/reprend la simulation
+    Bouton Suivant: Lance une génération en mode pause
+    Slider Zoom: Ajuste la taille des cellules de 1x à 5x (6x en mode Paint)
+    Slider Vitesse: Ajuste la vitesse de la simulation
+    Bouton Couleur: Change la couleur des cellules
+    CheckBox Dessins: Active/Desactive le mode dessin
+    ComboBox Règle: Sélectionne la règle de vie (Default, HighLife, Day & Night, Seed, Paint)
+    ComboBox Densité: Ajuste la densité initiale (Faible, Moyenne, Élevée)
+
+Nouveau Mode Paint
+    Clic gauche: Peint une cellule vivante avec la couleur actuelle du jeu
+    Clic droit: Efface une cellule (la tue)
+    Glissement souris: Peint/efface en continu
+    Zoom automatique à 6x en mode Paint pour une meilleur visibilité 
+

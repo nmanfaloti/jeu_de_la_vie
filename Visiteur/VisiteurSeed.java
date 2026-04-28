@@ -1,0 +1,26 @@
+package jeu.Visiteur;
+
+import jeu.JeuDeLaVie;
+import jeu.Cellule.Cellule;
+import jeu.Commande.CommandeMeurt;
+import jeu.Commande.CommandeVit;
+
+public class VisiteurSeed extends Visiteur {
+
+    public VisiteurSeed(JeuDeLaVie jeu) {
+        super(jeu);
+    }
+
+    @Override
+    public void visiteCelluleVivante(Cellule c) {
+        jeu.ajouteCommande(new CommandeMeurt(c));
+    }
+
+    @Override
+    public void visiteCelluleMorte(Cellule c) {
+        int voisins = c.nombreVoisinesVivantes(jeu);
+        if (voisins == 2) {
+            jeu.ajouteCommande(new CommandeVit(c));
+        }
+    }
+}
